@@ -1,0 +1,147 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+    <xacro:macro name="swerve_wheel" params="prefix">
+        <link name="${prefix}_wheel">
+            <inertial>
+                <mass value="0.000225853" />
+                <origin xyz="-0.0005111 0 0" rpy="0 -0 0" />
+                <inertia ixx="2.49643e-07" ixy="6.39556e-15" ixz="-1.10774e-14" iyy="1.6512e-07" iyz="7.65592e-15" izz="1.6512e-07" />
+            </inertial>
+            <visual>
+                <origin xyz="-0.0372999 0 0" rpy="6.32827e-15 1.0472 1.5708" />
+                <geometry>
+                    <mesh filename="package://robot_frc/meshes/swerve/wheel/WCP_0326_Rev1___10_32_Tapped_Hole1.stl" scale="1 1 1" />
+                </geometry>
+                <material name="0.827451_0.839216_0.827451_0.000000_0.000000">
+                    <color rgba="0.827451 0.839216 0.827451 1" />
+                </material>
+            </visual>
+            <visual>
+                <origin xyz="0 0 0" rpy="8.46545e-15 3.55982e-16 -1.06755e-14" />
+                <geometry>
+                    <mesh filename="package://robot_frc/meshes/swerve/wheel/WCP_1621_002_Rev1__CirPattern14.stl" scale="1 1 1" />
+                </geometry>
+                <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+                    <color rgba="0.25098 0.25098 0.25098 1" />
+                </material>
+            </visual>
+            <visual>
+                <origin xyz="0.0298836 -0.0087312 0.0151230" rpy="1.5708 -1.16779 -1.5708" />
+                <geometry>
+                    <mesh filename="package://robot_frc/meshes/swerve/wheel/WCP_0267_Rev1__Body_Move_Copy2.stl" scale="1 1 1" />
+                </geometry>
+                <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+                    <color rgba="0.25098 0.25098 0.25098 1" />
+                </material>
+            </visual>
+            <visual>
+                <origin xyz="0.0349250 0 0" rpy="0 1.5708 -1.28548e-14" />
+                <geometry>
+                    <mesh filename="package://robot_frc/meshes/swerve/wheel/WCP_0271_Rev1__Chamfer1.stl" scale="1 1 1" />
+                </geometry>
+                <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+                    <color rgba="0.25098 0.25098 0.25098 1" />
+                </material>
+            </visual>
+            <visual>
+                <origin xyz="0.0298836 0.0087313 0.0151230" rpy="1.5708 -1.34609 -1.5708" />
+                <geometry>
+                    <mesh filename="package://robot_frc/meshes/swerve/wheel/WCP_0267_Rev1__Body_Move_Copy2.stl" scale="1 1 1" />
+                </geometry>
+                <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+                    <color rgba="0.25098 0.25098 0.25098 1" />
+                </material>
+            </visual>
+            <visual>
+                <origin xyz="0.0298836 0.0174625 0" rpy="0 -1.5708 -3.72914e-15" />
+                <geometry>
+                    <mesh filename="package://robot_frc/meshes/swerve/wheel/WCP_0267_Rev1__Body_Move_Copy2.stl" scale="1 1 1" />
+                </geometry>
+                <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+                    <color rgba="0.25098 0.25098 0.25098 1" />
+                </material>
+            </visual>
+            <visual>
+                <origin xyz="0.0298836 -0.0174625 0" rpy="1.5708 -1.03934 -1.5708" />
+                <geometry>
+                    <mesh filename="package://robot_frc/meshes/swerve/wheel/WCP_0267_Rev1__Body_Move_Copy2.stl" scale="1 1 1" />
+                </geometry>
+                <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+                    <color rgba="0.25098 0.25098 0.25098 1" />
+                </material>
+            </visual>
+            <visual>
+                <origin xyz="0 0 0" rpy="8.46545e-15 3.97616e-16 -1.07551e-14" />
+                <geometry>
+                    <mesh filename="package://robot_frc/meshes/swerve/wheel/WCP_1621_001_Rev1__CirPattern14.stl" scale="1 1 1" />
+                </geometry>
+                <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+                    <color rgba="0.25098 0.25098 0.25098 1" />
+                </material>
+            </visual>
+            <visual>
+                <origin xyz="-0.0002780 -0.0444495 0" rpy="1.19927e-14 0.785398 -2.21341e-15" />
+                <geometry>
+                    <mesh filename="package://robot_frc/meshes/swerve/wheel/WCP_1612_Rev1__Stock_SwerveXS2_Master_1.stl" scale="1 1 1" />
+                </geometry>
+                <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+                    <color rgba="0.25098 0.25098 0.25098 1" />
+                </material>
+            </visual>
+            <visual>
+                <origin xyz="0.0206375 0 0" rpy="2.37891 -3.42317e-15 3.14159" />
+                <geometry>
+                    <mesh filename="package://robot_frc/meshes/swerve/wheel/WCP_0779_Rev1__Chamfer1.stl" scale="1 1 1" />
+                </geometry>
+                <material name="0.647059_0.619608_0.588235_0.000000_0.000000">
+                    <color rgba="0.647059 0.619608 0.588235 1" />
+                </material>
+            </visual>
+            <visual>
+                <origin xyz="0 0 0" rpy="4.91274e-15 2.95551e-15 -7.96318e-15" />
+                <geometry>
+                    <mesh filename="package://robot_frc/meshes/swerve/wheel/WCP_0310_Rev1__Boss_Extrude1.stl" scale="1 1 1" />
+                </geometry>
+                <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+                    <color rgba="0.25098 0.25098 0.25098 1" />
+                </material>
+            </visual>
+            <visual>
+                <origin xyz="-0.0206375 0 0" rpy="4.91274e-15 3.66772e-15 -8.07965e-15" />
+                <geometry>
+                    <mesh filename="package://robot_frc/meshes/swerve/wheel/WCP_0779_Rev1__Chamfer1.stl" scale="1 1 1" />
+                </geometry>
+                <material name="0.647059_0.619608_0.588235_0.000000_0.000000">
+                    <color rgba="0.647059 0.619608 0.588235 1" />
+                </material>
+            </visual>
+            <visual>
+                <origin xyz="0.0298836 -0.0087312 -0.0151229" rpy="1.5708 -0.965345 -1.5708" />
+                <geometry>
+                    <mesh filename="package://robot_frc/meshes/swerve/wheel/WCP_0267_Rev1__Body_Move_Copy2.stl" scale="1 1 1" />
+                </geometry>
+                <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+                    <color rgba="0.25098 0.25098 0.25098 1" />
+                </material>
+            </visual>
+            <visual>
+                <origin xyz="0.0298836 0.0087313 -0.0151229" rpy="1.5708 -0.952212 -1.5708" />
+                <geometry>
+                    <mesh filename="package://robot_frc/meshes/swerve/wheel/WCP_0267_Rev1__Body_Move_Copy2.stl" scale="1 1 1" />
+                </geometry>
+                <material name="0.250980_0.250980_0.250980_0.000000_0.000000">
+                    <color rgba="0.25098 0.25098 0.25098 1" />
+                </material>
+            </visual>
+            <visual name = "pneu_vermelho">
+                <origin xyz="0 0 0" rpy="8.46545e-15 3.97616e-16 -1.07551e-14" />
+                <geometry>
+                    <mesh filename="package://robot_frc/meshes/swerve/wheel/WCP_1622_Rev1_Simplified__Fillet26.stl" scale="1 1 1" />
+                </geometry>
+                <material name="vermelho">
+                    <color rgba="0 0 0 1"/>
+                </material>
+            </visual>
+        </link>
+    </xacro:macro>
+</robot>
