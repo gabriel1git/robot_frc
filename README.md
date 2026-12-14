@@ -1,4 +1,4 @@
-![Swerve](image/swerve.png)
+
 
 <h3 align="center">WCP Swerve X2S</h3>
 
